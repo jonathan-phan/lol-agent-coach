@@ -38,7 +38,7 @@ with st.sidebar:
     os.environ["RIOT_MODE"] = data_mode
     if data_mode == "demo":
         name, tag = riot_client.DEMO_PLAYER
-        st.info(f"**Demo mode**: analyzing an anonymized sample match as {name}#{tag}. No Riot key needed.")
+        st.info(f"**Demo mode**: analyzing an anonymized sample match as {name}#{tag}. No Riot key needed (an LLM key is still required).")
         game_name, tag_line = name, tag
     else:
         st.success("**Live mode**: your real games, through the Riot API.")
